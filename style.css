@@ -36,10 +36,16 @@ p { color: var(--ink-2); text-wrap: pretty; }
 .btn.small { padding: 8px 18px; font-size: 16px; border-radius: 13px; }
 .btn svg { width: 20px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
 
-.cta { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 16px 18px; }
-.soon { display: inline-flex; align-items: center; gap: 14px; color: var(--ink-2); font-weight: 600; white-space: nowrap; }
+.cta { display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-end; gap: 16px 18px; }
+.soon { display: grid; justify-items: center; color: #ffd873; font-weight: 700; line-height: 1.3; white-space: nowrap; }
+.gold-arrow { width: 64px; margin: 4px 0 7px; overflow: visible; filter: drop-shadow(0 0 7px rgb(255 190 50 / .75)); animation: hover-arrow 1.7s ease-in-out infinite alternate; }
+@keyframes hover-arrow { from { transform: translateY(-4px); } to { transform: translateY(4px); } }
+.sparkles { fill: #fff6d2; }
+.sparkles path { animation: twinkle 1.6s ease-in-out infinite; }
+.sparkles path:nth-child(2) { animation-delay: -.5s; } .sparkles path:nth-child(3) { animation-delay: -.95s; } .sparkles path:nth-child(4) { animation-delay: -1.3s; } .sparkles path:nth-child(5) { animation-delay: -.25s; }
+@keyframes twinkle { 50% { opacity: .1; } }
 /* black, with red and gold streaks running in from both ends */
-.pro-btn { position: relative; isolation: isolate; overflow: hidden; display: inline-flex; align-items: center; gap: 9px; padding: 15px 46px; border-radius: 16px; background: #000; color: #fff; font-weight: 750; text-decoration: none; box-shadow: inset 0 0 0 1px rgb(255 190 80 / .42), -8px 0 30px -8px rgb(255 40 30 / .55), 8px 0 30px -8px rgb(255 180 40 / .5); transition: transform .4s var(--out); }
+.pro-btn { line-height: 1.6; position: relative; isolation: isolate; overflow: hidden; display: inline-flex; align-items: center; gap: 9px; padding: 15px 46px; border-radius: 16px; background: #000; color: #fff; font-weight: 750; text-decoration: none; box-shadow: inset 0 0 0 1px rgb(255 190 80 / .42), -8px 0 30px -8px rgb(255 40 30 / .55), 8px 0 30px -8px rgb(255 180 40 / .5); transition: transform .4s var(--out); }
 .pro-btn:hover { transform: translateY(-2px); }
 .pro-btn:active { transform: scale(.96); }
 .pro-btn svg { width: 18px; fill: #ffc83d; filter: drop-shadow(0 0 5px rgb(255 190 50 / .8)); }
