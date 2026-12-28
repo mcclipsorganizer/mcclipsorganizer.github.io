@@ -92,7 +92,7 @@ p { color: var(--ink-2); text-wrap: pretty; }
 .demo-buttons svg { width: 22px; fill: currentColor; }
 .i-pause, .playing .i-play { display: none; }
 .playing .i-pause { display: inline; }
-.chapters { display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; margin-top: 20px; }
+.chapters { display: grid; grid-template-columns: repeat(7, 1fr); gap: 14px; margin-top: 20px; }
 .chapters button { position: relative; padding: 14px 4px 6px; border: 0; background: none; color: #9699a2; font: inherit; font-size: 16px; font-weight: 600; text-align: left; cursor: pointer; transition: color .25s; }
 .chapters button::before, .chapters button::after { content: ''; position: absolute; top: 0; left: 0; height: 4px; width: 100%; border-radius: 4px; background: rgb(255 255 255 / .16); }
 .chapters button::after { background: var(--accent); transform: scaleX(var(--done, 0)); transform-origin: left; }
@@ -163,8 +163,8 @@ footer span:first-child { color: var(--ink); font-weight: 700; }
   .row, .flip, .install, .faq { grid-template-columns: minmax(0, 1fr); padding-top: 96px; }
   .faq { padding: 0 0 90px; }
   .install { padding-bottom: 80px; }
-  .chapters { grid-template-columns: repeat(3, 1fr); gap: 12px; }
-  .chapters button { font-size: 15px; }
+  .chapters { grid-template-columns: repeat(4, 1fr); gap: 12px; }
+  .chapters button { padding-inline: 0; font-size: 14px; white-space: nowrap; }
   .flip > div { order: 0; }
   .install { padding-top: 110px; }
   .later { font-size: min(.8em, 8vw); white-space: nowrap; }

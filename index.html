@@ -22,14 +22,14 @@
 <link rel="preload" href="fonts/lilita.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/mono.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/pixel.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=3aaa4e14">
+<link rel="stylesheet" href="style.css?v=a04e7fc4">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="nav">
   <a class="logo" href="#top">MC Clips Organizer</a>
-  <nav aria-label="Main"><a href="#features">Features</a><a href="#themes">Themes</a><a href="#install">Install</a><a href="#faq">FAQ</a><a href="#highlights">Highlight finder</a><a href="#wobble">Wobble writer</a></nav>
+  <nav aria-label="Main"><a href="#features">Features</a><a href="#themes">Themes</a><a href="#install">Install</a><a href="#faq">FAQ</a><a href="#highlights">Highlight finder</a></nav>
   <a class="btn small" data-download href="#install">Download</a>
 </header>
 
@@ -53,8 +53,8 @@
     <small data-blur>Free. Apple Silicon (M1 or newer), macOS 11 or later. 121 MB.</small>
     <div class="demo" id="demo">
       <div class="window">
-        <video width="1920" height="1200" muted loop playsinline preload="none" poster="img/demo.jpg?v=7fd10130" aria-label="Silent demo of the app: a folder is dropped in and sorted, then clips are searched, music is played, a script is written, a project is opened and the theme is changed.">
-          <source src="img/demo.mp4?v=65108a58" type="video/mp4">
+        <video width="1920" height="1200" muted loop playsinline preload="none" poster="img/demo.jpg?v=5a7ab6c1" aria-label="Silent demo of the app: a folder is dropped in and sorted, then clips are searched, music is played, a script is written, a project is opened, an instant replay is saved as a clip and the theme is changed.">
+          <source src="img/demo.mp4?v=67f3e6ef" type="video/mp4">
         </video>
         <div class="demo-buttons">
           <button data-play aria-label="Play the demo"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M8 5v14l11-7z"/><path class="i-pause" d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></button>
@@ -63,11 +63,12 @@
       </div>
       <div class="chapters" role="group" aria-label="Jump to a part of the demo">
         <button data-at="0">Drop it in</button>
-        <button data-at="8.1">Find it</button>
-        <button data-at="15.8">Hear it</button>
-        <button data-at="24.1">Write it</button>
-        <button data-at="31.4">Plan it</button>
-        <button data-at="36.3">Style it</button>
+        <button data-at="6.4">Find it</button>
+        <button data-at="13.8">Hear it</button>
+        <button data-at="21.1">Write it</button>
+        <button data-at="27.5">Plan it</button>
+        <button data-at="32.1">Clip it</button>
+        <button data-at="43.7">Style it</button>
       </div>
     </div>
   </section>
@@ -131,26 +132,8 @@
     </div>
   </section>
 
-  <section id="wobble">
-    <div class="row flip">
-      <div>
-        <h2 data-blur>Meet Wobble writer.</h2>
-        <p data-blur>A free writing app that runs in your browser, with glassy toolbars and bouncy buttons. Pick from every Google font, choose a background or use your own picture, and it saves as you type.</p>
-        <p data-blur>Nothing to install, and no account.</p>
-        <p data-blur><a class="btn" href="https://mcclipsorganizer.github.io/wobble-writer/">Open Wobble writer</a></p>
-      </div>
-      <figure class="window"><img src="img/wobble.jpg?v=2" width="1280" height="800" loading="lazy" alt="Wobble writer with a document open over a night sky background"></figure>
-    </div>
-    <div class="row" id="fixes">
-      <div>
-        <h2 data-blur>Give every website the wobble.</h2>
-        <p data-blur>Wobble fixes is a free browser extension with 42 switches. Turn your highlight into liquid glass, make buttons bounce, darken bright sites, stop videos playing by themselves, and more.</p>
-        <p data-blur>For Chrome, Brave, Edge and similar browsers on a computer. You add it by hand, and the <a href="https://github.com/mcclipsorganizer/wobble-fixes#readme">steps are on GitHub</a>.</p>
-        <p data-blur><a class="btn" href="https://github.com/mcclipsorganizer/wobble-fixes/releases/latest/download/wobble-fixes.zip">Download Wobble fixes</a></p>
-      </div>
-      <figure class="window"><img src="img/fixes.jpg" width="1280" height="800" loading="lazy" alt="Two paragraphs on a web page highlighted with clear glass bubbles, beside the panel of Wobble fixes switches"></figure>
-    </div>
-    <div class="row flip" id="highlights">
+  <section id="highlights">
+    <div class="row">
       <div>
         <h2 data-blur>Find the best bits of a long recording.</h2>
         <p data-blur>Highlight finder listens to your gameplay for the moments that get loud, like shouting, laughing and explosions. Watch each one, adjust where it starts and ends, and save it as a clip in full quality.</p>
